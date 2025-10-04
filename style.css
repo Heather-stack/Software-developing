@@ -1,0 +1,36 @@
+.mainheader{
+    color: blue;
+    text-align: center;
+}
+.aboutme{
+    font-weight: bold;
+    text-align: center;
+    text-decoration: underline;
+    color: blue;
+}
+.answer{
+    font-weight: bold;
+}
+.form{
+    text-align: center;
+    text-decoration: underline;
+    font-weight: bold;
+    width:50%;
+    margin: 40px;
+    padding: 20px;
+    border: 1px solid;
+    color: blue;
+}
+.button{
+    color: blue;
+    padding: 20px 40px;
+    border: 2px solid;
+    border-radius: 5 px;
+    cursor: pointer;
+    width:200px;
+    height: 50px;
+    font-size:18px;
+}
+.body{
+    background-color: aquamarine;
+}

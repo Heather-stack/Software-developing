@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="referrer" content="origin-when-cross-origin">
+    <script>//<![CDATA[
+      var s = false;
+      function l() {
+        setTimeout(f, 10000);
+        if (document.referrer) {
+          try {
+            var pm = /(^|&|\?)px=([^&]*)(&|$)/i;
+            var px = window.location.href.match(pm);
+            var rs = document.referrer;
+            if (px != null) {
+              if (rs.match(pm))
+                rs = rs.replace(pm, "$1px=" + px[2] + "$3");
+              else if (rs.indexOf("?") != -1)
+                rs = rs + "&px=" + px[2];
+              else
+                rs = rs + "?px=" + px[2];
+            }
+            history.replaceState({}, "Bing", rs);
+            window.addEventListener("pageshow", function(e) { if (e.persisted || (typeof window.performance != "undefined" && window.performance.navigation.type === 2)) window.location.reload(); });
+            s = true;
+            setTimeout(r, 10);
+            return;
+          } catch (e) {}
+        }
+        r();
+      }
+      function r() {
+        var u = "/images/search?q=image%20of%20tung%20tung%20sahur&FORM=IQFRBA&id=3A08FAEA268A719752AE0F2DCDA34515971AA0B0";
+        if (s)
+          window.location.href = u;
+        else
+          window.location.replace(u);
+      }
+      function f() {
+        document.getElementById("fb").style.display = "block";
+      }
+      //]]>
+    </script>
+  </head>
+  <body onload="l()">
+    <div id="fb" style="display: none">
+      Please <a href="https://www.bing.com/ck/a?!&&p=b8f0d6463c37259196709edc6573deb41aca3b4a82f28fa1ccf11743789c51e2JmltdHM9MTc1Njk0NDAwMA&ptn=3&ver=2&hsh=4&fclid=086ee980-f5c4-6d9e-332e-fa0bf4ff6c67&u=a1L2ltYWdlcy9zZWFyY2g_cT1pbWFnZSUyMG9mJTIwdHVuZyUyMHR1bmclMjBzYWh1ciZGT1JNPUlRRlJCQSZpZD0zQTA4RkFFQTI2OEE3MTk3NTJBRTBGMkRDREEzNDUxNTk3MUFBMEIw&ntb=F">click here</a> if the page does not redirect automatically ...
+    </div>
+  </body>
+</html>

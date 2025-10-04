@@ -1,0 +1,27 @@
+.cont{
+    display: flex;
+    padding: 20px;
+    outline: 2px solid red;
+    gap: 5%;
+}
+.cont-map{
+    outline: 1px solid red;
+    border-radius: 10px;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 2%;
+}
+.form input{
+    width:400px;
+}
+.formtextarea{
+    height:50vh ;
+}
+.form button{
+    height: 5vh;
+    font-weight: bold;
+    background-color: red;
+    color: white;
+}
